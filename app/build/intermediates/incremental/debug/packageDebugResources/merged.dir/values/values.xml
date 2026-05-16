@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clay">#A85D3F</color>
+    <color name="clay_deep">#6A3426</color>
+    <color name="leaf">#3F6B4B</color>
+    <color name="paper">#FFF7EA</color>
+    <color name="turmeric">#D79A2B</color>
+    <string name="app_name">Kumbara-Kala</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/clay_deep</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

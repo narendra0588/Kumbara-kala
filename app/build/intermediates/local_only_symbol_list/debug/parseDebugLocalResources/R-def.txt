@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+color clay
+color clay_deep
+color leaf
+color paper
+color turmeric
+drawable ic_launcher
+drawable img_cookware
+drawable img_curd_pot
+drawable img_diya
+drawable img_water_pot
+string app_name
+style AppTheme
+xml file_paths

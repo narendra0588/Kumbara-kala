@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.mindmatrix.kumbarakala.app-debug-12:/drawable_img_curd_pot.xml.flat",
+        "source": "com.mindmatrix.kumbarakala.app-main-14:/drawable/img_curd_pot.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kumbarakala.app-debug-12:/drawable_img_diya.xml.flat",
+        "source": "com.mindmatrix.kumbarakala.app-main-14:/drawable/img_diya.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kumbarakala.app-debug-12:/xml_file_paths.xml.flat",
+        "source": "com.mindmatrix.kumbarakala.app-main-14:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kumbarakala.app-debug-12:/drawable_img_cookware.xml.flat",
+        "source": "com.mindmatrix.kumbarakala.app-main-14:/drawable/img_cookware.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kumbarakala.app-debug-12:/drawable_img_water_pot.xml.flat",
+        "source": "com.mindmatrix.kumbarakala.app-main-14:/drawable/img_water_pot.xml"
+    },
+    {
+        "merged": "com.mindmatrix.kumbarakala.app-debug-12:/drawable_ic_launcher.xml.flat",
+        "source": "com.mindmatrix.kumbarakala.app-main-14:/drawable/ic_launcher.xml"
+    }
+]
